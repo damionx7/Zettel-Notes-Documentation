@@ -4,6 +4,34 @@ tags:
   - reference
 ---
 
+### 3.1.9
+
+🐛 Fix opening encrypted note from widgets  
+🐛 Fix saving while two notes are open side-by-side
+
+### 3.1.8
+
+⭐ New! Dried Lilac and Tropical Blue accent colours  
+🐛 Fix edits not syncing when leaving the app  
+🐛 Fix recent edits being lost on rotation or after returning to the app  
+🐛 Fix password asked twice when returning to an encrypted repository
+
+### 3.1.7
+
+⭐ New! Biometric unlock for encrypted repositories  
+⭐ New! System (Material You) colours on Android 12+  
+🐛 Fix showing notes list before decrypting repository
+
+### 3.1.6
+
+⭐ Support 'gocryptfs' encrypted repositories on x86 devices  
+🐛 Fix task list not updating when changed in editor  
+🐛 Fix crash on switching apps
+
+### 3.1.5
+
+🐛 Fix importing PGP Key
+
 ### 3.1.4
 
 ⭐ New! Encrypted repositories (gocryptfs)  
