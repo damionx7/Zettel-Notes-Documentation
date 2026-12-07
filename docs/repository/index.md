@@ -67,6 +67,7 @@ Supported extensions: `md`, `org`,`txt`,`text`, `mkd`, `mdwn`, `mdown`, `mdtxt`,
     - YAML Property `title: Note Title` is used to set title as `Note Title`.
 - First Heading
     - First Heading `# Note Title` is used to set title as `Note Title`.
+    - A heading underlined with `===` also counts, e.g. `Note Title` followed by a line of `===`.
 - Filename
     - Filename `Note Title.md` is used to set title as `Note Title`.
 - First line [v2.9.5](../changelog.md#295){ .zn-version }

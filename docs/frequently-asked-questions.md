@@ -34,8 +34,10 @@ Android's scoped storage stops apps from reading arbitrary files. Zettel Notes c
 Zettel Notes follows the same filename rules as Dropbox, so that notes sync everywhere. These characters are not allowed and are replaced when you create or rename a note:
 
 ```
-/ \ < > : " | ? * .
+/ \ < > : " | ? * %
 ```
+
+Control characters are not allowed either. Letters of any language (including combining marks, such as Devanagari vowel signs) and emoji are allowed.
 
 ## Notes and dates
 
@@ -76,6 +78,15 @@ After a sync, Zettel Notes rescans downloaded files in the background, which can
 3. Open the file with your phone's file manager to confirm its content.
 4. If the file is up to date but the app is not, report it in an [issue](https://github.com/damionx7/Zettel-Notes-Documentation/issues) with your sync method and the sync log.
 
+### Why is there a note named "(conflict …)"?
+
+Zettel Notes never silently overwrites changes made elsewhere. A copy such as `Note (conflict 2026-12-04 153012).md` is created when:
+
+- you save a note in the editor, but its file was changed or deleted outside the editor (for example by sync or another app) since you opened it. Your text is saved in the copy and the other version is kept.
+- an [encrypted note](repository/encryption.md) was changed on both sides before a sync. Encrypted notes cannot be merged, so the newer file is kept and the other one is saved, still encrypted, as the copy.
+
+Compare the two notes, keep what you need and delete the copy.
+
 ### How do I sync safely with Obsidian or another app?
 
 - Let the first Git clone finish completely before editing anything. If the clone shows an error, delete the repository in Zettel Notes and add it again rather than continuing.
@@ -107,13 +118,13 @@ Try these in order:
 
 ### Can I edit two notes side by side?
 
-Not reliably yet. Editing two notes at the same time in split screen or Samsung DeX has caused one note to overwrite the other ([issue #451](https://github.com/damionx7/Zettel-Notes-Documentation/issues/451)). Until this is fixed, edit one note at a time.
+Yes. Since [v3.1.9](changelog.md#319), each window loads and saves only its own note, so two notes can be edited side by side in split screen or Samsung DeX ([issue #451](https://github.com/damionx7/Zettel-Notes-Documentation/issues/451)).
 
 ## Encryption
 
 ### How does encryption work?
 
-Zettel Notes offers four methods: end-to-end, password-based, OpenPGP and in-app PGP key. Your password is never stored, so if you lose it, encrypted notes cannot be recovered. See [Note Encryption](repository/encryption.md).
+Zettel Notes offers four methods to encrypt notes: end-to-end, password-based, OpenPGP and in-app PGP key. A whole repository can also be stored in an encrypted folder (gocryptfs). If you lose the password, encrypted notes cannot be recovered. See [Note Encryption](repository/encryption.md).
 
 ## Installing and updating
 

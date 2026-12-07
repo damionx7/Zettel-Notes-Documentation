@@ -41,7 +41,7 @@ tags:
 **Sync and security**
 
 - [Git, Dropbox, WebDAV and SFTP sync](repository/synchronization/index.md) with a built-in [keys manager](repository/synchronization/keys-manager.md)
-- [Note encryption](repository/encryption.md) with a password or PGP key
+- [Note encryption](repository/encryption.md) with a password or PGP key, and [encrypted repositories](repository/encryption.md#encrypted-repositories-gocryptfs) with biometric unlock
 - [App lock](app-lock.md) with biometrics
 - [Automatic backups](auto-backup.md)
 
