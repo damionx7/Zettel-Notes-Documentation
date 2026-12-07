@@ -4,6 +4,23 @@ tags:
   - reference
 ---
 
+### 3.2.1
+
+⭐ New! Sync stops if it would delete most files; deleted files go to a sync-trash folder  
+⭐ New! Backups include encrypted repositories and keys, with AES-256 zip passwords  
+⭐ App settings folder (.zettel-notes) now syncs across devices  
+🐛 Fix code blocks going blank after returning to the app  
+🐛 Fix blank repository list after a cancelled or failed unlock
+
+### 3.2.0
+
+⭐ New! Themed (monochrome) app icon on Android 13+  
+⭐ New! Links to a heading in another note `[[note#Heading]]`  
+🐛 Fix Git sync deleting many files at once (sync now stops instead)  
+🐛 Fix files lost when moving a folder to another repository  
+🐛 Fix letters dropped from file names in Hindi and other scripts  
+🐛 Fix note title when the first heading is underlined with ===
+
 ### 3.1.9
 
 🐛 Fix opening encrypted note from widgets  
