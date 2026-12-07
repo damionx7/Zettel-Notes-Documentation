@@ -11,6 +11,10 @@ Each base theme can be customised with `Accent Color`, `Background Color`, `View
 
 To configure theme, go to `Settings > Theme`.
 
+## System colours
+
+On Android 12 and later, enable **Use system colours** to use Material You colours from your wallpaper [v3.1.7](../changelog.md#317){ .zn-version }. They replace the accent, toolbar and background colours.
+
 ## App icon
 
 Choose from 15 alternate launcher icons in `Misc > Switch App Icon` [v2.8.6](../changelog.md#286){ .zn-version }.
@@ -35,6 +39,8 @@ You can configure separate markdown style for light and dark theme. [Read more](
 - Purple
 - Red
 - Teal
+- Dried Lilac [v3.1.8](../changelog.md#318){ .zn-version }
+- Tropical Blue [v3.1.8](../changelog.md#318){ .zn-version }
 
 ## Toolbar Colors
 
@@ -90,4 +96,6 @@ Available background colours:
   <img src="/assets/img/theme-background-terminal.png" alt="Terminal"/>
   <figcaption>Terminal Background</figcaption>
 </figure>
+
+More backgrounds [v3.1.0](../changelog.md#310){ .zn-version }: Charcoal, Sepia, Mint, Lavender, Purple, Wine, Forest, Dracula, Nord and Monokai.
 

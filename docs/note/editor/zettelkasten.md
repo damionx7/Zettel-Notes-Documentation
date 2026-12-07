@@ -20,7 +20,7 @@ Type `[[` in the editor to pick a note and insert a link to it, e.g. `[[note.md]
 
 !!! tip
 
-    To configure note links, go to `Settings > Editor > Link Style`. You can select among `[[filename]]`, `[[filename.md]]`, `[[filename|title]]`, `[[filename.md|title]]`, `[[date]]`, `[[date]] title`, `[title](filename)`, `[title](filename.md)` and `[Title](../Filename.md)`.
+    To configure note links, go to `Settings > Editor and Viewer > Link Style`. You can select among `[[filename]]`, `[[filename.md]]`, `[[filename|title]]`, `[[filename.md|title]]`, `[[date]]`, `[[date]] title`, `[title](filename)`, `[title](filename.md)` and `[Title](../Filename.md)`.
 
 Links can be relative to the current note, e.g. `[[../file.md]]` [v2.7.2](../../changelog.md#272){ .zn-version }. To always insert absolute links (from the repository root), enable the absolute note links option in `Settings > Editor and Viewer`. Spaces in `[]()` links are written as `%20`.
 
@@ -65,6 +65,14 @@ To create inline heading links add # in front of link eg. `[Heading](#heading)`.
 !!! example
 
     Inline link for `# This is a heading` will be `[link](#this-is-a-heading)`.
+
+### Links to a heading in another note
+
+To link to a heading in another note, add `#` and the heading after the note name, e.g. `[[note#This is a heading]]`. Tapping the link opens the note and scrolls to the heading. Both `#This is a heading` and `#this-is-a-heading` work. To link to a heading in the same note, use `[[#This is a heading]]`.
+
+!!! note
+
+    Scrolling to the heading works in view mode. If the note opens in edit mode, switch to view mode to jump to the heading.
 
 ## Learn more about Zettelkasten method 📖
 

@@ -63,7 +63,7 @@ Then sync by tapping the sync button in the left navigation drawer.
 
 ## Configure Conflict Resolution 
 
-Configure conflict handling in `Settings > Synchronization` with the **Conflict Resolution** and **Merge Strategy** options. These apply to all sync methods.
+Configure conflict handling in `Settings > Synchronization` with the **Conflict Resolution** and **Merge Strategy** options. **Conflict Resolution** applies to all sync methods. **Merge Strategy** applies to Dropbox, WebDAV and SFTP; Git merges changes itself (see [Git](git.md#how-sync-handles-conflicts)).
 
 - **Conflict Resolution**
     - Auto
@@ -81,3 +81,8 @@ Configure conflict handling in `Settings > Synchronization` with the **Conflict 
             - Older changes win, from either side
         - Prefer New Changes (Preferred Option)
             - Newer changes win, from either side
+
+### Encrypted notes and repositories
+
+- [Encrypted notes](../encryption.md) are never merged line by line, because the result could not be decrypted. With **Auto**, the newer file is kept and the other one is saved, still encrypted, as a copy named `Note (conflict <date time>).md`. With **Prefer Local Changes** or **Prefer Remote Changes**, that side is kept.
+- [Encrypted repositories (gocryptfs)](../encryption.md#encrypted-repositories-gocryptfs) sync only their encrypted files, never decrypted notes. When a file changed on both sides, the newer file is kept.

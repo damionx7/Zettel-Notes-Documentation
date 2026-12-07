@@ -8,7 +8,7 @@ To edit a note, tap the **Edit** button in view mode.
 
 !!! tip
 
-    To open notes directly in edit mode, set `Settings > Editor > Default Mode` to **Edit**.
+    To open notes directly in edit mode, set `Settings > Editor and Viewer > Default Mode` to **Edit**.
 
 
 The editor has a text area in the centre and a row of editor buttons at the bottom of the screen.
@@ -233,5 +233,6 @@ These options are in `Settings > Editor and Viewer`:
 | Automatic list numbering | Continues ordered lists automatically |
 | Highlight double-space endings | Marks lines ending with two spaces (a Markdown line break) [v3.0.8](../../changelog.md#308){ .zn-version } |
 | Focus Mode | Enables focus mode for all notes |
+| Use in-built action toolbar | Shows the app's own toolbar for selected text, including actions from other apps such as Translate, instead of the Android one [v3.1.4](../../changelog.md#314){ .zn-version } |
 
 A YAML checker in the editor flags invalid [frontmatter](../yaml-frontmatter.md) [v2.7.8](../../changelog.md#278){ .zn-version }.

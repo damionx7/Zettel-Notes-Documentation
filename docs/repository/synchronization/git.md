@@ -7,7 +7,7 @@ tags:
 
 Git synchronization works only with repositories in the app's private storage, because of Android storage restrictions.
 
-To set it up, select **Setup Git** when creating a [repository](../index.md).
+To set it up, choose **Git repository** as the storage when creating a [repository](../index.md).
 
 <figure>
 <img src="/assets/img/synchronization-git.jpeg" alt="add repository"/>
@@ -61,6 +61,14 @@ When a note changes, the app syncs with the Git server as follows:
 4. **Push**: All the changes are pushed to the git server.
 
 By default, local changes win when a conflict cannot be merged (Git's "ours" strategy). To change this, see [Configure Conflict Resolution](index.md#configure-conflict-resolution).
+
+## Protection against mass deletion
+
+If at least 10 files, and more than half of all files in the Git repository, are missing from the folder, the sync stops and nothing is committed or pushed. This usually means a clone that did not finish, or a folder the app cannot read, rather than notes you deleted on purpose. Check the folder and storage permission, or restore the files, then sync again.
+
+!!! note
+
+    To delete more than half of the notes on purpose, commit the deletion from another Git client.
 
 ## Demo video
 
