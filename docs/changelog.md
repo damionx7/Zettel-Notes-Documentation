@@ -4,6 +4,12 @@ tags:
   - reference
 ---
 
+### 3.2.2
+
+⭐ Settings option to disable syncing config (.zettel-notes) folder  
+🐛 Fix error when syncing broken git repository  
+🐛 Fix crashing sync intents without extras
+
 ### 3.2.1
 
 ⭐ New! Sync stops if it would delete most files; deleted files go to a sync-trash folder  
