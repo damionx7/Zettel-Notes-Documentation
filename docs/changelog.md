@@ -4,6 +4,17 @@ tags:
   - reference
 ---
 
+### 3.2.4
+
+⭐ Edit repository config from the repository viewer  
+🐛 Fix code blocks not wrapping in view mode when Line Wrap is on  
+🐛 Fix trailing-space highlight on full-width lines  
+🐛 Fix recent notes dropping off the Recent widget after an edit
+
+### 3.2.3
+
+🐛 Fix Editor Toolbar buttons (if no buttons shown, then reset from toolbar)
+
 ### 3.2.2
 
 ⭐ Settings option to disable syncing config (.zettel-notes) folder  
