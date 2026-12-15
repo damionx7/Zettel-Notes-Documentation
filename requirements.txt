@@ -18,9 +18,9 @@ pathspec==1.1.1
     # via zensical
 pygments==2.21.0
     # via zensical
-pymdown-extensions==13.1.2
+pymdown-extensions==14.0
     # via zensical
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   pymdown-extensions
     #   zensical

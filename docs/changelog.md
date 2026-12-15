@@ -4,6 +4,13 @@ tags:
   - reference
 ---
 
+### 3.2.5 
+
+⭐ Improve adding Git repository  
+🐛 Fix crash when selecting text in the note viewer  
+🐛 Fix cloning a new Git repository whose folder already exists  
+🐛 Fix wide headings wrapping to an empty line
+
 ### 3.2.4
 
 ⭐ Edit repository config from the repository viewer  
