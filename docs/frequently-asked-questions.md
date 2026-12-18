@@ -132,14 +132,6 @@ Zettel Notes offers four methods to encrypt notes: end-to-end, password-based, O
 
 Add the [Zettel Notes F-Droid repository](download.md#f-droid-repository) to an F-Droid client.
 
-### F-Droid downloads are slow
-
-The F-Droid repository server can occasionally be slow. If so, use this mirror instead:
-
-```
-https://gitlab.com/royalhacker/fdroid-live/-/raw/master
-```
-
 ### How do I become a beta tester?
 
 1. Join the [Google Group](https://groups.google.com/g/znotes).

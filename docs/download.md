@@ -27,8 +27,6 @@ The F-Droid repository carries Zettel Notes, its plugins and the developer's oth
     B1358F5B942E5676B2935B83F39E3BAA363F3FDA9E53DB62113551D14B09A173
     ```
 
-If downloads are slow, use the [mirror URL](frequently-asked-questions.md#f-droid-downloads-are-slow).
-
 ## Beta testing
 
 1. Join the [Google Group](https://groups.google.com/g/znotes).
