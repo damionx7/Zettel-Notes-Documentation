@@ -7,7 +7,7 @@ Source for the documentation site of [Zettel Notes](https://www.zettelnotes.com)
 ## Download the app
 
 - [Google Play Store](https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes)
-- [F-Droid repository](https://thedoc.eu.org/fdroid/repo/)
+- [F-Droid repository](https://f-droid.thedoc.eu.org/)
 
 ## Build the docs locally
 

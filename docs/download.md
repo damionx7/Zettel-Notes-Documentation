@@ -18,7 +18,7 @@ The F-Droid repository carries Zettel Notes, its plugins and the developer's oth
 2. Add this repository:
 
     ```
-    https://thedoc.eu.org/fdroid/repo
+    https://f-droid.thedoc.eu.org/repo/
     ```
 
 3. Check that the fingerprint matches:
