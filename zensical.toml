@@ -39,6 +39,7 @@ nav = [
       "repository/synchronization/keys-manager.md",
     ] },
     "repository/encryption.md",
+    "repository/out-of-app-decryption.md",
     "repository/importer.md",
     "auto-backup.md",
     "recycle-bin.md",
