@@ -4,6 +4,35 @@ tags:
   - reference
 ---
 
+### 3.2.9
+
+⭐ Combine Copy and Move actions in NoteBottomSheet  
+🐛 Fix memory leaks and crashes
+
+### 3.2.8
+
+⭐ New! Toolbar size slider (75%–300%) for editor buttons, meta keys, and group popups  
+⭐ New! Reorder and toggle meta keys from the editor toolbar  
+🐛 Fix URLs opening by default in Edit Mode and ignore links inside code  
+🐛 Fix scroll position when switching or double-tapping between view and edit modes  
+🐛 Fix SSH key picker and allow multi-line paste when setting up Git  
+🐛 Fix automatic backups ignoring Maximum Files
+
+### 3.2.7
+
+⭐ New! `$clipboard$` variable in templates and text snippets  
+⭐ Settings option to hide text selection menu entries  
+⭐ Separator setting for Add to Note  
+⭐ Empty note name allowed when a hidden date prefix is set  
+⭐ Navigation drawer highlights the open repository  
+⭐ Plugin Manager lists every plugin with a short description and price  
+🐛 Fix crash when sorting editor toolbar buttons
+
+### 3.2.6
+
+⭐ Repository picker highlights the current repository  
+🐛 Fixed Back in dialogs on Android 16
+
 ### 3.2.5 
 
 ⭐ Improve adding Git repository  

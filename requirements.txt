@@ -8,7 +8,7 @@ click==8.5.1
     # via zensical
 jinja2==3.1.6
     # via zensical
-markdown==3.11.4
+markdown==3.11.5
     # via
     #   pymdown-extensions
     #   zensical
@@ -16,9 +16,9 @@ markupsafe==3.0.4
     # via jinja2
 pathspec==1.1.1
     # via zensical
-pygments==2.21.0
+pygments==2.21.1
     # via zensical
-pymdown-extensions==14.0
+pymdown-extensions==14.0.1
     # via zensical
 pyyaml==6.0.5
     # via
@@ -26,7 +26,7 @@ pyyaml==6.0.5
     #   zensical
 tomli==2.5.0
     # via zensical
-zensical==0.1.6
+zensical==0.1.8
     # via -r requirements.in
-zensical-ui==0.0.45
+zensical-ui==0.0.47
     # via zensical
