@@ -11,7 +11,13 @@ tags:
 Chat with an AI model from the note you are writing, and put the replies into the note.
 
 !!! note
-    You need an [OpenAI API key](https://platform.openai.com/account/api-keys) or an OpenAI-compatible server. This is an unofficial app and isn't affiliated with OpenAI.
+    The chat works without an API key, using free AI from OVHcloud. You can also use your own [OpenAI API key](https://platform.openai.com/account/api-keys) or an OpenAI-compatible server. This is an unofficial app and isn't affiliated with OpenAI.
+
+## Free AI
+
+If you haven't set an API key, the chat uses [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/). The plugin asks you once before it sends anything there.
+
+The free AI answers about 2 messages a minute, shared by everyone on your network. If it is busy, wait a minute and send again. For more, connect to your own server.
 
 ## Connect to a server
 
@@ -19,7 +25,7 @@ Open the plugin's settings from the chat screen.
 
 | Setting | What to enter |
 | --- | --- |
-| **API Key** | The key for your server. Leave it empty if the server doesn't need one. |
+| **API Key** | The key for your server. Leave it empty to use the free AI, or if your own server doesn't need a key. |
 | **API Url** | The server's address. The host alone, an address ending in `/v1`, and the full `/chat/completions` address all work. The default is `https://api.openai.com`. |
 | **Model** | Pick from the server's list, or type a model name. |
 | **System Prompt** | Instructions on the style and behavior of the AI. |
@@ -58,5 +64,6 @@ The chat uses your wallpaper colors on Android 12 and later. Turn off **Material
 
 ## Privacy
 
-- Your messages, and the note's text while **Include this note** is on, are sent to the server you set in **API Url**.
+- Your messages, and the note's text while **Include this note** is on, are sent to the server you set in **API Url**, or to OVHcloud if you use the free AI.
+- OVHcloud says it doesn't store messages or train AI on them, and runs its models in the EU. It logs your IP address.
 - The API key and saved chats are encrypted on your device and left out of Android backups. Enter the key again after moving to a new device.
