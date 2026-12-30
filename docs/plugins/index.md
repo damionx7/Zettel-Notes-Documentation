@@ -18,6 +18,7 @@ The main app is, and will remain, free. Some plugins are paid; buying them funds
 | [Document Scanner](doc-scanner-plugin.md) | Scan documents and attach them as PDFs |
 | [Donation](donation-plugin.md) | Support development (adds no features) |
 | [LaTeX](latex-plugin.md) | Search and insert LaTeX symbols |
+| [Live Dictation](live-dictation-plugin.md) | Offline live dictation in a floating popup |
 | [Location](location-plugin.md) | Insert your current location |
 | [OCR](ocr-plugin.md) | Extract text from images |
 | [Speech to Text](speech-to-text-plugin.md) | Dictate into a note |
